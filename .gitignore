@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+.env*
+*.log
+
+# heavy and regenerable: scenes, models, videos (spinner/.gitignore lets the one published model through)
+*.blend
+*.blend1
+*.glb
+*.fbx
+*.mp4
+
+# one machine's settings (farm client, paths to sibling tools): see local.example.sh
+/local.sh
+*.local.sh
+
+# private working notes kept beside the public ones
+*.local.md

@@ -1,0 +1,63 @@
+# Published from this folder: scripts, notes and the small JSON files the scripts read.
+# Everything below is made by the scripts, is heavy, or belongs to one machine, and stays local.
+# (sound/ has its own .gitignore.)
+
+# working notes kept verbatim beside the published ones
+*.local.md
+
+# pictures, video, sound, fonts, caches
+*.png
+*.jpg
+*.jpeg
+*.svg
+*.exr
+*.mp4
+*.wav
+*.ttf
+*.glb
+*.vdb
+*.bin
+*.out
+
+# Houdini scenes carry the machine's paths inside; liftoff/build_liftoff.py rebuilds them (add "nosim" to only write one)
+*.hiplc
+*.hip
+liftoff/vdb/
+
+# stills and farm state
+renders/
+farm_bundle/
+farm_results/
+farm_spec.json
+farm_spend.log
+
+# the shots in motion
+anim/frames/
+anim/results_*/
+anim/spec_*.json
+
+# the making-of videos: frames, farm state, frozen copies of other folders' scripts, generated captions, segments
+bts/check/
+bts/farm/
+bts/farm_bundle/
+bts/farmout_*
+bts/finals/
+bts/frames/
+bts/liftoff/
+bts/preview/
+bts/seg*/
+bts/src/
+bts/stills/
+bts/studio/
+bts/text/
+bts_spinner/check/
+bts_spinner/farm/
+bts_spinner/farm_bundle/
+bts_spinner/frames/
+bts_spinner/preview/
+bts_spinner/seg*/
+bts_spinner/src/
+bts_spinner/studio/
+bts_spinner/text/
+bts_spinner/timing/
+bts_spinner/work/

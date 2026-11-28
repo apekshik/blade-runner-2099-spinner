@@ -1,0 +1,19 @@
+{
+ "units": "metres",
+ "axes": "+Y down the street, +X right, +Z up",
+ "wall_x": 6.7,
+ "road_half_width": 4.5,
+ "kerb": 0.15,
+ "water_level": -0.00783797373197517,
+ "length": [
+  -30.0,
+  420.0
+ ],
+ "stats": {
+  "objects": 5411,
+  "meshes": 596,
+  "unique_tris": 801970,
+  "instanced_tris": 2073484
+ },
+ "modules": 572
+}

@@ -1,0 +1,40 @@
+{
+ "object": "cabin of a flying patrol car: cast alloy dash and console, leather seats on painted shells, switch panels, two control sticks, pedals, padded door liners",
+ "understanding": [
+  "Cast and sheet alloy dash, console and panels; leather cushions on painted seat shells; rubber grips; padded and painted liners on the doors. None of it is thin sheet that dents in use: it is a cabin, not a container, so its shape is left alone (severity 0) and only the surface is aged.",
+  "It is used every shift and never cleaned properly. Boots bring grit onto the floor, the pedals and the sills; hands leave grease on everything they reach; dust settles on every upward face and stays in every recess; drink and condensation run down the upright faces and dry there.",
+  "Paint and anodising wear through on the edges a hand, a sleeve or a boot rubs: console edges, the monitor hood, seat shell rims, door pulls. Leather wears pale on the pleat crowns and dark in the valleys.",
+  "No rain reaches it, so nothing pools on its upward faces and rust here is brown tarnish and staining, not flaking: in corners and seams, low down near the floor, and in patches on the alloy. Dirt is heaviest near the floor and in the hollows between parts (the photographs of the prop, refs/ref_7.jpg and refs/ref_15.jpg, show exactly this: dark corners, bright rubbed edges, tan dust in the embossed trim)."
+ ],
+ "material": "heavy",
+ "hits": {
+  "dent": 0,
+  "crush": 0,
+  "axial": 0,
+  "bend": 0
+ },
+ "depth": 0,
+ "wear": {
+  "rust": 0.6,
+  "patch": 0.3,
+  "crevice": 0.9,
+  "ground": 0.7,
+  "pooling": 0.1,
+  "crease": 0,
+  "scrape": 0,
+  "edge_wear": 1,
+  "grime": 0.6
+ },
+ "decay": {
+  "moss": 0,
+  "lichen": 0,
+  "streak": 0.8,
+  "soil": 0.8,
+  "splash_m": 0.3,
+  "north": [
+   0,
+   -1,
+   0
+  ]
+ }
+}

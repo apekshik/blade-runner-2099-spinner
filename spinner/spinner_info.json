@@ -1,0 +1,586 @@
+{
+ "units": "metres",
+ "front": "-Y",
+ "up": "+Z",
+ "triangles": 465804,
+ "groups": {
+  "body": {
+   "triangles": 77078,
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "materials": [
+    "spinner_paint",
+    "spinner_paint_in",
+    "spinner_dark",
+    "spinner_paint_red",
+    "spinner_steel",
+    "spinner_lamp_red",
+    "spinner_rubber",
+    "spinner_frit",
+    "spinner_lens"
+   ],
+   "rest_rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "door_L": {
+   "triangles": 33972,
+   "pivot": [
+    1.015,
+    -1.19,
+    0.99
+   ],
+   "materials": [
+    "spinner_paint",
+    "spinner_dark",
+    "spinner_rubber",
+    "spinner_frit",
+    "spinner_steel",
+    "spinner_zinc",
+    "spinner_teal",
+    "spinner_leather",
+    "spinner_alu",
+    "spinner_screens",
+    "spinner_cast",
+    "spinner_red_paint"
+   ],
+   "rest_rotation_deg": [
+    0.0,
+    15.0,
+    0.0
+   ],
+   "axis": "X",
+   "min_deg": 0,
+   "max_deg": 78,
+   "what": "scissor door, hinge at the front upper corner; keep the rest Y rotation, add X to open"
+  },
+  "door_L_glass": {
+   "triangles": 268,
+   "pivot": [
+    1.015,
+    -1.19,
+    0.99
+   ],
+   "materials": [
+    "spinner_glass"
+   ],
+   "rest_rotation_deg": [
+    0.0,
+    15.0,
+    0.0
+   ]
+  },
+  "body_glass": {
+   "triangles": 380,
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "materials": [
+    "spinner_glass_ws",
+    "spinner_glass"
+   ],
+   "rest_rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "lights": {
+   "triangles": 12,
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "materials": [
+    "spinner_lights"
+   ],
+   "rest_rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "pod_L": {
+   "triangles": 18762,
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "materials": [
+    "spinner_paint",
+    "spinner_dark",
+    "spinner_steel",
+    "spinner_cast",
+    "spinner_zinc"
+   ],
+   "rest_rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "wheel_FL": {
+   "triangles": 1584,
+   "pivot": [
+    0.91,
+    -2.25,
+    0.12
+   ],
+   "materials": [
+    "spinner_rubber",
+    "spinner_steel"
+   ],
+   "rest_rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "axis": "X",
+   "min_deg": null,
+   "max_deg": null,
+   "what": "front roller, free spin"
+  },
+  "wheel_R": {
+   "triangles": 1584,
+   "pivot": [
+    0.0,
+    1.98,
+    0.36
+   ],
+   "materials": [
+    "spinner_rubber",
+    "spinner_steel"
+   ],
+   "rest_rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "axis": "X",
+   "min_deg": null,
+   "max_deg": null,
+   "what": "rear roller, free spin"
+  },
+  "interior": {
+   "triangles": 62976,
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "materials": [
+    "spinner_metal_int",
+    "spinner_rubber",
+    "spinner_leather",
+    "spinner_dark",
+    "spinner_steel",
+    "spinner_alu"
+   ],
+   "rest_rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "cabin_fit": {
+   "triangles": 108148,
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "materials": [
+    "spinner_zinc",
+    "spinner_dark",
+    "spinner_alu",
+    "spinner_chrome",
+    "spinner_lamp_red",
+    "spinner_steel",
+    "spinner_shell",
+    "spinner_red_plastic",
+    "spinner_grip",
+    "spinner_cast",
+    "spinner_metal_int",
+    "spinner_rubber"
+   ],
+   "rest_rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "seats": {
+   "triangles": 53388,
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "materials": [
+    "spinner_leather",
+    "spinner_shell",
+    "spinner_alu",
+    "spinner_steel",
+    "spinner_metal_int",
+    "spinner_dark",
+    "spinner_zinc",
+    "spinner_rubber",
+    "spinner_red_plastic",
+    "spinner_grip"
+   ],
+   "rest_rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "screens": {
+   "triangles": 42,
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "materials": [
+    "spinner_screens"
+   ],
+   "rest_rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "lever_L": {
+   "triangles": 19338,
+   "pivot": [
+    0.82,
+    -0.74,
+    0.8
+   ],
+   "materials": [
+    "spinner_cast",
+    "spinner_steel",
+    "spinner_zinc",
+    "spinner_chrome",
+    "spinner_rubber",
+    "spinner_dark",
+    "spinner_lamp_red",
+    "spinner_grip"
+   ],
+   "rest_rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "axis": "X",
+   "min_deg": -18,
+   "max_deg": 8,
+   "what": "pilot's left control stick, on its bracket pin"
+  },
+  "lever_R": {
+   "triangles": 19338,
+   "pivot": [
+    0.235,
+    -0.74,
+    0.8
+   ],
+   "materials": [
+    "spinner_cast",
+    "spinner_steel",
+    "spinner_zinc",
+    "spinner_chrome",
+    "spinner_rubber",
+    "spinner_dark",
+    "spinner_lamp_red",
+    "spinner_grip"
+   ],
+   "rest_rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "axis": "X",
+   "min_deg": -18,
+   "max_deg": 8,
+   "what": "pilot's right control stick, on its bracket pin"
+  },
+  "pedal_L": {
+   "triangles": 7172,
+   "pivot": [
+    0.64,
+    -1.0,
+    0.3
+   ],
+   "materials": [
+    "spinner_cast",
+    "spinner_grip",
+    "spinner_steel",
+    "spinner_zinc",
+    "spinner_dark"
+   ],
+   "rest_rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "axis": "X",
+   "min_deg": 0,
+   "max_deg": 20,
+   "what": "pedal"
+  },
+  "pedal_R": {
+   "triangles": 7172,
+   "pivot": [
+    0.4,
+    -1.0,
+    0.3
+   ],
+   "materials": [
+    "spinner_cast",
+    "spinner_grip",
+    "spinner_steel",
+    "spinner_zinc",
+    "spinner_dark"
+   ],
+   "rest_rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "axis": "X",
+   "min_deg": 0,
+   "max_deg": 20,
+   "what": "pedal"
+  },
+  "door_R": {
+   "triangles": 33976,
+   "pivot": [
+    -1.015,
+    -1.19,
+    0.99
+   ],
+   "materials": [
+    "spinner_paint",
+    "spinner_dark",
+    "spinner_rubber",
+    "spinner_frit",
+    "spinner_steel",
+    "spinner_zinc",
+    "spinner_teal",
+    "spinner_leather",
+    "spinner_alu",
+    "spinner_screens",
+    "spinner_cast",
+    "spinner_red_paint"
+   ],
+   "rest_rotation_deg": [
+    0.0,
+    -15.0,
+    0.0
+   ],
+   "axis": "X",
+   "min_deg": 0,
+   "max_deg": 78,
+   "what": "scissor door, hinge at the front upper corner; keep the rest Y rotation, add X to open"
+  },
+  "door_R_glass": {
+   "triangles": 268,
+   "pivot": [
+    -1.015,
+    -1.19,
+    0.99
+   ],
+   "materials": [
+    "spinner_glass"
+   ],
+   "rest_rotation_deg": [
+    0.0,
+    -15.0,
+    0.0
+   ]
+  },
+  "pod_R": {
+   "triangles": 18762,
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "materials": [
+    "spinner_paint",
+    "spinner_dark",
+    "spinner_steel",
+    "spinner_cast",
+    "spinner_zinc"
+   ],
+   "rest_rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "wheel_FR": {
+   "triangles": 1584,
+   "pivot": [
+    -0.91,
+    -2.25,
+    0.12
+   ],
+   "materials": [
+    "spinner_rubber",
+    "spinner_steel"
+   ],
+   "rest_rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "axis": "X",
+   "min_deg": null,
+   "max_deg": null,
+   "what": "front roller, free spin"
+  }
+ },
+ "lamps": {
+  "tail_L": {
+   "centre": [
+    0.7525,
+    2.601,
+    1.02
+   ],
+   "facing": [
+    0,
+    1,
+    0
+   ],
+   "size": [
+    0.325,
+    0.084
+   ],
+   "colour": [
+    1.0,
+    0.045,
+    0.015
+   ]
+  },
+  "pod_L": {
+   "centre": [
+    0.92,
+    -2.6535,
+    0.4265
+   ],
+   "facing": [
+    0,
+    -1,
+    0
+   ],
+   "size": [
+    0.164,
+    0.365
+   ],
+   "colour": [
+    1.0,
+    0.5,
+    0.13
+   ]
+  },
+  "tail_R": {
+   "centre": [
+    -0.7525,
+    2.601,
+    1.02
+   ],
+   "facing": [
+    0,
+    1,
+    0
+   ],
+   "size": [
+    0.325,
+    0.084
+   ],
+   "colour": [
+    1.0,
+    0.045,
+    0.015
+   ]
+  },
+  "pod_R": {
+   "centre": [
+    -0.92,
+    -2.6535,
+    0.4265
+   ],
+   "facing": [
+    0,
+    -1,
+    0
+   ],
+   "size": [
+    0.164,
+    0.365
+   ],
+   "colour": [
+    1.0,
+    0.5,
+    0.13
+   ]
+  },
+  "bay_L": {
+   "centre": [
+    0.46,
+    -1.7222,
+    0.63
+   ],
+   "facing": [
+    0,
+    -1,
+    0
+   ],
+   "size": [
+    0.056,
+    0.28
+   ],
+   "colour": [
+    1.0,
+    0.5,
+    0.13
+   ]
+  },
+  "bay_R": {
+   "centre": [
+    -0.455,
+    -1.676,
+    0.63
+   ],
+   "facing": [
+    0,
+    -1,
+    0
+   ],
+   "size": [
+    0.056,
+    0.28
+   ],
+   "colour": [
+    1.0,
+    0.5,
+    0.13
+   ]
+  }
+ },
+ "lamp_material": {
+  "mesh": "lights",
+  "texture": "textures/lights.png",
+  "emission_strength": 180.0
+ }
+}

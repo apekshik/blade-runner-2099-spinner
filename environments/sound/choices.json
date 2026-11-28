@@ -1,0 +1,6 @@
+{
+ "from": "marks made by ear on listen.html, 2026-11-28; anything not listed was left unmarked and is not used",
+ "good": ["S1b", "S1c", "S1d", "S1e", "S1f", "S2a", "S2c", "S3a", "S3d", "S4c", "S5d", "S7a", "S8b", "S8c", "T2a"],
+ "bad": ["S2b", "S3b", "S3c", "S3e", "S6a", "S6b", "S6c", "S8a", "S8d", "T3a"],
+ "said": {"S5d": "really good, liked a lot", "S8c": "for the whoosh, the first piece of the pass-by"}
+}

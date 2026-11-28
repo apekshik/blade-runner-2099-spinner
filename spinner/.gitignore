@@ -1,0 +1,19 @@
+# Local only: heavy, regenerable, or not ours to publish.
+# reference stills and prop photos the model was built from (not ours to redistribute)
+refs/
+# AnyWreck's working files for the cabin dirt (wear.sh rebuilds them)
+wear/
+# renders, bakes, the full export and farm traffic (go.sh, wear.sh, farm.sh and assemble.py rebuild them)
+renders/
+textures/
+# of the export only the repository-sized model is tracked (web_glb.py); the FBX also carries the exporting machine's paths
+export/*
+!export/spinner_web.glb
+farm_bundle/
+farm_results/
+farm_spec.json
+# check reports written by check_clash.py and check_inside.py
+clash.json
+inside.json
+# Houdini scenes carry the saving machine's paths; houdini_render.py --save writes a fresh one
+houdini/

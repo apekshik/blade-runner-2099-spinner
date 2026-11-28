@@ -1,0 +1,21 @@
+{
+ "units": "metres",
+ "axes": "camera at the origin 25 m up, looking +Y",
+ "tower_A": [
+  61.0,
+  1400.0,
+  0.0
+ ],
+ "tower_B": [
+  103.0,
+  1445.0,
+  0.0
+ ],
+ "lamps": 1140,
+ "stats": {
+  "objects": 25,
+  "meshes": 25,
+  "unique_tris": 568044,
+  "instanced_tris": 568044
+ }
+}

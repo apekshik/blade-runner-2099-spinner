@@ -1,0 +1,25 @@
+{
+ "units": "metres",
+ "axes": "camera at the origin 400 m up, looking +Y",
+ "slabs": [
+  "left_near",
+  "left_back",
+  "left_far",
+  "top_centre",
+  "right_centre",
+  "right_near",
+  "right_back",
+  "far_a",
+  "far_b",
+  "far_c",
+  "edge_l",
+  "edge_r"
+ ],
+ "lamps": 35314,
+ "stats": {
+  "objects": 14,
+  "meshes": 14,
+  "unique_tris": 995252,
+  "instanced_tris": 995252
+ }
+}

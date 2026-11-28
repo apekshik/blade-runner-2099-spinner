@@ -1,0 +1,6 @@
+# Local only: the downloaded recordings (fetch.mjs gets them again; CREDITS.md lists them), working files and mixes.
+src/
+work/
+layers_*/
+*.wav
+listen.html

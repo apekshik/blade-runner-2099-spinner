@@ -1,4 +1,4 @@
-# Spinner lift-off
+# Blade Runner 2099 spinner: the lift-off
 
 Two police spinners start up on a wet street, lift off on four jets and fly out over the camera: one 18-second shot,
 built from nothing. This repository is everything that made it. The car and the street are modelled by Blender

@@ -32,7 +32,8 @@ VIEWS = [v for v in ("wide", "tall") if v in A] or ["wide", "tall"]
 SPP = opt("--spp", 384); SCALE = opt("--scale", 100); CLAY = "--clay" in A; TAG = opt("--tag", "")
 OUT = os.path.abspath(opt("--out", os.path.join(HERE, "renders")))
 SPINNER = os.path.abspath(opt("--spinner", os.path.join(HERE, "..", "spinner", "spinner_baked.blend")))
-FRAMES = opt("--frames", ""); RECOMP = "--recomp" in A; KEEP_EXR = "--keep-exr" in A or RECOMP;          # --recomp never deletes the EXRs it works from DUMP = opt("--dump-motion", ""); FX = opt("--fx", ""); JETVIEW = opt("--jet-view", "")
+FRAMES = opt("--frames", ""); RECOMP = "--recomp" in A; DUMP = opt("--dump-motion", ""); FX = opt("--fx", ""); JETVIEW = opt("--jet-view", "")
+KEEP_EXR = "--keep-exr" in A or RECOMP          # --recomp never deletes the EXRs it works from
 FLARE = {}
 for a in A:
     if "=" in a and not a.startswith("--") and A[A.index(a) - 1] not in ("--fx", "--fx-look", "--out", "--spinner", "--dump-motion", "--tag", "--frames"):
